@@ -2,7 +2,7 @@ name: Execute Test Suite
 on:
   push:
     branches:
-      - "*"
+      - "ci/**"
   pull_request:
     branches:
       - master
